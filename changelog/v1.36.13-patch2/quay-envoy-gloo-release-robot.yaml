@@ -1,0 +1,6 @@
+changelog:
+  - type: NON_USER_FACING
+    resolvesIssue: false
+    description: >-
+      Pushes release images to quay with the solo-io+envoy-gloo-release robot
+      instead of the shared solobot account.
